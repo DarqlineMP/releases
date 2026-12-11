@@ -6,8 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Read [Get your server listed](https://docs.darqline.com/server/listing) first: it lists the requirements and
-        when a server is taken off the list. This issue is public, so post nothing you want to keep private.
+        Read [Get your server listed](https://docs.darqline.com/server/listing) first: it lists the requirements and when a server is taken off the list. This issue is public, so post nothing you want to keep private.
   - type: dropdown
     id: request
     attributes:
