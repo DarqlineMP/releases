@@ -1,0 +1,74 @@
+name: Server listing request
+description: Add your server to the launcher's server list, or change or remove its entry.
+title: "Server listing: "
+labels: [server-listing]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Read [Get your server listed](https://docs.darqline.com/server/listing) first: it lists the requirements and
+        when a server is taken off the list. This issue is public, so post nothing you want to keep private.
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Add my server
+        - Change my server's entry
+        - Remove my server
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Server name
+      description: 1 to 48 characters, shown in the launcher as written here.
+      placeholder: Downtown Racing
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Address and port
+      description: A DNS name or an IPv4 address, and the game port.
+      placeholder: play.example.com:23277
+    validations:
+      required: true
+  - type: input
+    id: identity
+    attributes:
+      label: Identity line from the server log
+      description: The server prints it at every start.
+      placeholder: "server identity <fingerprint> (key <64 hex digits>): server_identity.key"
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Languages
+      description: The languages spoken on the server, as English names separated by commas.
+      placeholder: English, Polish
+  - type: textarea
+    id: mode
+    attributes:
+      label: Game mode
+      description: What players do on the server, in a sentence or two.
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact
+      description: How to reach the operator besides this issue, such as a Discord name or a website.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Check
+      options:
+        - label: I run this server and keep a backup of its `server_identity.key`.
+          required: true
+        - label: >-
+            For an addition or a change: the server uses the protocol revision of the current client and meets the
+            requirements of the listing page.
